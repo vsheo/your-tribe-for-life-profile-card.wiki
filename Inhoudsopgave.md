@@ -1,7 +1,7 @@
 Welcome to the your-tribe-for-life-profile-card wiki!
 
 # Uitleg over:
-- Responsiveness
+- [Responsiveness](https://github.com/vsheo/your-tribe-for-life-profile-card/wiki/Responsiveness)
 - Styleguide
 - Component: Fieldset
   - Change color & fonts

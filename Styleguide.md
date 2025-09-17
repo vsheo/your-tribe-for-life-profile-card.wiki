@@ -10,6 +10,8 @@ De styleguide zit in [src/lib/assets/style.css](https://github.com/vsheo/your-tr
   - om deze font te grbuiken op de website heb ik classes gemaakt, afhankelijk van welke class op de body staat veranderd de font van alle tekst
     - [link naar code](https://github.com/vsheo/your-tribe-for-life-profile-card/blob/5047f39e140a90cb2ffcba22a674b36170889a86/src/lib/assets/style.css#L73-L89)
 
+video veranderen van fonts
+
 
 - en als laatst staan hier ook alle kleuren in classes, met custom properties daarin.
 in deze classes hebben de custom properties dezelfde naam, maar andere waardes,
@@ -19,3 +21,5 @@ in deze classes hebben de custom properties dezelfde naam, maar andere waardes,
   - [classes op body](https://github.com/vsheo/your-tribe-for-life-profile-card/blob/5047f39e140a90cb2ffcba22a674b36170889a86/src/app.html#L10)
   - [voorbeeld CSS op een element](https://github.com/vsheo/your-tribe-for-life-profile-card/blob/5047f39e140a90cb2ffcba22a674b36170889a86/src/routes/%2Bpage.svelte#L48)
 
+
+video veranderen van kleuren

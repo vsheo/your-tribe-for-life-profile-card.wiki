@@ -22,4 +22,9 @@ in deze classes hebben de custom properties dezelfde naam, maar andere waardes,
   - [voorbeeld CSS op een element](https://github.com/vsheo/your-tribe-for-life-profile-card/blob/5047f39e140a90cb2ffcba22a674b36170889a86/src/routes/%2Bpage.svelte#L48)
 
 
+Om Style.css te grbuiken wordt het in [+layout.svelte geimporteed](https://github.com/vsheo/your-tribe-for-life-profile-card/blob/5047f39e140a90cb2ffcba22a674b36170889a86/src/routes/%2Blayout.svelte#L3) met Js
+Hierna kan je CSS die hierin staat op alle pagina's van de website gebruikt worden.
+
+
+
 video veranderen van kleuren

@@ -6,4 +6,3 @@ Welcome to the your-tribe-for-life-profile-card wiki!
 - Component: Fieldset
   - Change color & fonts
   - Color transition animation
-- Data ophalen
